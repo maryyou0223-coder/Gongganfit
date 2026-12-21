@@ -96,7 +96,7 @@
       radial-gradient(420px 320px at 4% 92%, rgba(251,235,224,.9), transparent 70%),
       var(--paper);
   }
-  .hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:56px;align-items:center}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
   .eyebrow{
     display:inline-flex;align-items:center;gap:9px;
     background:var(--green-soft);color:var(--green-deep);
@@ -106,9 +106,10 @@
   .eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--terra);flex:none}
   h1{
     margin:0 0 22px;
-    font-size:clamp(2.1rem,4.15vw,3.45rem);
+    font-size:clamp(1.95rem,3.8vw,3.3rem);
     line-height:1.24;letter-spacing:-.035em;font-weight:800;
   }
+  .nowrap{white-space:nowrap}
   h1 .hl{
     background:linear-gradient(180deg,transparent 60%,rgba(196,104,60,.26) 60%);
     padding:0 2px;
@@ -439,7 +440,7 @@
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <p class="eyebrow"><i aria-hidden="true"></i>소형 상가 · 파티룸 · 무인매장 비교견적</p>
-        <h1>소형 상가·파티룸·무인매장,<br><span class="hl">거품 뺀 실속 인테리어</span> 1:1 비교견적</h1>
+        <h1>소형 상가·파티룸·무인매장,<br><span class="hl">거품 뺀 실속 인테리어</span> <span class="nowrap">1:1 비교견적</span></h1>
         <p class="lead">어디에 물어봐야 할지, 받은 견적이 적정한지 막막하셨죠? 조건만 1분이면 충분합니다. 내 조건에 맞는 시공팀 2~3곳의 견적을 한눈에 비교해 안내해 드립니다.</p>
         <div class="hero-cta">
           <a class="btn btn-primary btn-lg" href="#quote">무료 견적 신청하기 <span aria-hidden="true">→</span></a>
