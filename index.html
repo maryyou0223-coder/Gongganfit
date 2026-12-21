@@ -389,6 +389,13 @@
       border-top:1px solid var(--line);
     }
     .mobile-cta .btn{width:100%}
+    /* Netlify 무료 플랜 배지(우하단 고정)가 하단 버튼을 가리지 않도록 여유를 둡니다 */
+    .host-netlify body{padding-bottom:128px}
+    .host-netlify .mobile-cta{padding-bottom:calc(52px + env(safe-area-inset-bottom))}
+    .host-netlify .site-footer{padding-bottom:92px}
+  }
+  @media (min-width:721px){
+    .host-netlify .site-footer{padding-bottom:78px}
   }
   @media (max-width:560px){
     .wrap{padding:0 18px}
@@ -833,6 +840,11 @@
 <script>
 (function () {
   "use strict";
+
+  /* Netlify 호스팅(netlify.app)에서는 무료 플랜 배지가 우하단에 고정으로 표시됩니다 */
+  if (/\.netlify\.app$/i.test(location.hostname)) {
+    document.documentElement.classList.add("host-netlify");
+  }
 
   /* 견적 접수 API (Google Apps Script 웹 앱) */
   var API = "https://script.google.com/macros/s/AKfycbwi0I50Am1JTczARdZ8pqA7OLC_6gLhgXc-m0zHp2sOJc8WCUFm7Mvy8hPjvfMd-v5g/exec";
